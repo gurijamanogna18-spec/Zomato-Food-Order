@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zomato Food Order</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+header{
+background:#e23744;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.coupon{
+background:#fff3cd;
+text-align:center;
+padding:15px;
+font-size:18px;
+border-bottom:2px dashed #e23744;
+}
+
+.coupon span{
+color:red;
+font-weight:bold;
+}
+
+.section-title{
+margin:30px 20px;
+color:#e23744;
+}
+
+.food-row{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:220px;
+border-radius:10px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.discount{
+background:#e23744;
+color:white;
+padding:5px;
+}
+
+.price{
+color:green;
+font-weight:bold;
+}
+
+button{
+margin:10px;
+padding:8px 15px;
+border:none;
+background:#e23744;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#c82333;
+}
+
+.cart-row{
+display:flex;
+justify-content:center;
+padding:30px;
+}
+
+.cart{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+width:300px;
+}
+
+.total{
+font-size:18px;
+color:green;
+margin-top:10px;
+}
+
+.place-order{
+background:green;
+}
+
+.place-order:hover{
+background:darkgreen;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+/* NAVIGATION BAR */
+
+.navbar{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:15px;
+}
+
+.navbar a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+background:#c82333;
+padding:8px 15px;
+border-radius:5px;
+transition:0.3s;
+}
+
+.navbar a:hover{
+background:#a71d2a;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Zomato Food Ordering</h1>
+<p>Order Delicious Food with Special Discounts</p>
+
+<!-- Navigation Bar -->
+
+<div class="navbar">
+
+<a href="index.html">🏠 Home</a>
+
+<a href="profile.html">👤 Profile</a>
+
+</div>
+
+</header>
+
+<div class="coupon">
+🎉 Use Coupon Code: <span>ZOMATO50</span> & Get 50% OFF (Max ₹100)
+</div>
+
+<!-- Biriyani -->
+
+<h2 class="section-title">🍛 Biriyanis</h2>
+
+<div class="food-row">
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.eNPtoFIvAZzN9d8lXQrFSwHaE8?w=305&h=203&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">20% OFF</div>
+<h3>Veg Biriyani</h3>
+<p class="price">₹150</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.Yw0kF41mmQMimAivFgOxswHaHa?w=183&h=183&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">25% OFF</div>
+<h3>Chicken Biriyani</h3>
+<p class="price">₹220</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.roijp_A3h5rwXk3vWSasdAHaFa?w=247&h=180&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">30% OFF</div>
+<h3>Mutton Biriyani</h3>
+<p class="price">₹280</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<!-- Haleem -->
+
+<h2 class="section-title">🥘 Haleem</h2>
+
+<div class="food-row">
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.LRCItFvN0UHJPKaOjN3lvQHaLH?w=115&h=180&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">25% OFF</div>
+<h3>Non-Veg Haleem</h3>
+<p class="price">₹200</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<!-- Traditional -->
+
+<h2 class="section-title">🍲 Traditional</h2>
+
+<div class="food-row">
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.hnO5tS_RuwVPq5iP_Dd7HgHaHa?w=186&h=186&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">15% OFF</div>
+<h3>Bisi Bele Bath</h3>
+<p class="price">₹120</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<!-- Fast Food -->
+
+<h2 class="section-title">🍜 Fast Food</h2>
+
+<div class="food-row">
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.fV68xzkH66ZxND2SA2N2xwHaHa?w=211&h=211&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">20% OFF</div>
+<h3>Fried Rice</h3>
+<p class="price">₹160</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.Sl0Mk8Amead7kzFSQxPA0gHaJx?w=186&h=246&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">20% OFF</div>
+<h3>Noodles</h3>
+<p class="price">₹150</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<!-- Snacks -->
+
+<h2 class="section-title">🍔 Snacks</h2>
+
+<div class="food-row">
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.U-jN9lsv2e7R4ymGQ9m1qQHaFj?w=258&h=193&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">25% OFF</div>
+<h3>KFC Chicken</h3>
+<p class="price">₹220</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.L6FZ0EnHckPd9Se-Lk4VwwHaEJ?w=330&h=185&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">25% OFF</div>
+<h3>Pizza</h3>
+<p class="price">₹180</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.swj8Jny2lUSn_zfPaeJQawHaHa?w=231&h=180&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">25% OFF</div>
+<h3>Burger</h3>
+<p class="price">₹120</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<!-- Desserts -->
+
+<h2 class="section-title">🍨 Desserts</h2>
+
+<div class="food-row">
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.PB50B-v0gQq_Dz8SDbW_ZwHaEK?w=333&h=187&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">15% OFF</div>
+<h3>Double Ka Meetha</h3>
+<p class="price">₹90</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.Cb43x9BybZPS_KSEeZ0pPgHaEo?w=239&h=180&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">15% OFF</div>
+<h3>Kaddu Kheer</h3>
+<p class="price">₹80</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.ScfOQ1Yi3NDDM78F03wLLQHaLG?w=115&h=180&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">20% OFF</div>
+<h3>Gulab Jamun Ice Cream</h3>
+<p class="price">₹110</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/OIP.R0qh7u2lAN9KRwGnBETKGwHaE8?w=186&h=124&c=7&r=0&o=7&dpr=1.8&pid=1.7&rm=3">
+<div class="discount">20% OFF</div>
+<h3>Apricot Delight</h3>
+<p class="price">₹140</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+<!-- Cart -->
+
+<div class="cart-row">
+
+<div class="cart">
+
+<h2>🛒 Your Cart</h2>
+
+<p id="cart-items">Cart is empty</p>
+
+<div class="total" id="total-price">
+Total Amount: ₹0
+</div>
+
+<button class="place-order">Place Order</button>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Zomato Clone | Designed for Practice
+</footer>
+
+<script>
+function showProfile(){
+document.getElementById("profileBox").style.display="block";
+}
+
+function closeProfile(){
+document.getElementById("profileBox").style.display="none";
+}
+
+function scrollToCart(){
+document.querySelector(".cart-row").scrollIntoView({
+behavior:"smooth"
+});
+}
+let cart=[];
+let total=0;
+
+const buttons=document.querySelectorAll(".card button");
+const cartItems=document.getElementById("cart-items");
+const totalPrice=document.getElementById("total-price");
+
+buttons.forEach(button=>{
+
+button.addEventListener("click",function(){
+
+const card=this.parentElement;
+
+const name=card.querySelector("h3").innerText;
+
+const priceText=card.querySelector(".price").innerText;
+
+const price=parseInt(priceText.replace("₹",""));
+
+cart.push({name,price});
+
+total+=price;
+
+updateCart();
+
+});
+
+});
+
+function updateCart(){
+
+let list="";
+
+cart.forEach(item=>{
+list+=item.name+" - ₹"+item.price+"<br>";
+});
+
+cartItems.innerHTML=list;
+
+let discount=total*0.5;
+
+if(discount>100){
+discount=100;
+}
+
+let finalTotal=total-discount;
+
+totalPrice.innerHTML=
+"Total: ₹"+total+
+"<br>Coupon Discount: ₹"+discount+
+"<br><b>Final Amount: ₹"+finalTotal+"</b>";
+
+}
+
+document.querySelector(".place-order").addEventListener("click",function(){
+
+if(cart.length===0){
+
+alert("Cart is empty!");
+return;
+
+}
+
+alert("Order Placed Successfully!");
+
+cart=[];
+total=0;
+
+cartItems.innerHTML="Cart is empty";
+totalPrice.innerHTML="Total Amount: ₹0";
+
+});
+
+</script>
+
+</body>
+</html>
